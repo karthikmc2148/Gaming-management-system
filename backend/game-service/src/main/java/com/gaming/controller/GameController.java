@@ -90,6 +90,7 @@ public class GameController {
         return ResponseEntity.noContent().build();
     }
 
+
     @GetMapping("/hello")
     public String sayHello() {
         return "Hello from GameController!";
